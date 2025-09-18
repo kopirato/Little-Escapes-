@@ -1,4 +1,4 @@
-const OPENAI_API_KEY = "your-api-key-here";
+const OPENAI_API_KEY = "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";
 
 async function fetchAIResponse(prompt) {
     const response = await fetch("https://api.openai.com/v1/chat/completions", {
